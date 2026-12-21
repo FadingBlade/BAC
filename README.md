@@ -1,4 +1,4 @@
-# Blade Account Card (BAC)
+# BladeAccountCard (BAC)
 
 <div align="center">
 
@@ -10,9 +10,7 @@
 
 ---
 
-*A file-based cryptographic identity and authentication system using encrypted credential files, browser-side challenge signing, and a Cloudflare Pages and D1 backend.
-
-BAC users authenticate with an issued `.bac` credential file and its password. The encrypted private key stays client-side; BAC stores the corresponding public key and credential state.
+A file-based cryptographic identity and authentication system using encrypted credential files, browser-side challenge signing, and a Cloudflare Pages and D1 backend.
 
 > **Release:** 1.2.2  
 > **Status:** First public release / prototype
@@ -119,10 +117,12 @@ BAC v1.2 adds a simple one-time-ticket SSO flow for websites you control. Regist
 
 ---
 
+---
+
 <div align="center">
 
-**A Fading Blade project**
+**FADING BLADE · SOFTWARE**
 
-[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
+[Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
 
 </div>
