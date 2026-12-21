@@ -1,5 +1,15 @@
 # Blade Account Card
 
+<div align="center">
+
+**FADING BLADE · SOFTWARE**
+
+[Organization](https://github.com/FadingBlade) · [Repository](https://github.com/FadingBlade/BAC) · [Report an issue](https://github.com/FadingBlade/BAC/issues)
+
+</div>
+
+---
+
 **Blade Account Card (BAC)** is a file-based cryptographic identity system built for Cloudflare Pages, Pages Functions, and D1.
 
 BAC users authenticate with an issued `.bac` credential file and its password. The encrypted private key stays client-side; BAC stores the corresponding public key and credential state.
@@ -104,3 +114,14 @@ See `LICENSE`.
 ## Website integration
 
 BAC v1.2 adds a simple one-time-ticket SSO flow for websites you control. Register a site under **Applications**, send users to `/login?app=APP_ID`, and redeem the returned 60-second one-use ticket from your backend using the App Secret. See `INTEGRATION.md` and `examples/cloudflare-pages/`.
+
+
+---
+
+<div align="center">
+
+**A Fading Blade project**
+
+[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
+
+</div>
