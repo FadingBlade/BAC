@@ -1,7 +1,7 @@
 # Security Policy
 
 ## Scope
-Blade Account Card v1.0.0 is a prototype/source-available identity system. It is not a DoD CAC/PIV implementation, audited production identity provider, or substitute for hardware-backed credentials.
+Blade Account Card v1.2.2 is a prototype/source-available identity system. It is not a DoD CAC/PIV implementation, audited production identity provider, or substitute for hardware-backed credentials.
 
 ## Credential security
 A `.bac` file contains an ECDSA P-256 private key encrypted locally with AES-256-GCM. Its encryption key is derived from the user's file password with PBKDF2-HMAC-SHA-256. The server stores only the public key and lifecycle state.
