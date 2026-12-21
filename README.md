@@ -113,12 +113,6 @@ BAC v1.2 adds a simple one-time-ticket SSO flow for websites you control. Regist
 
 ---
 
----
-
----
-
----
-
 <div align="center">
 
 **FADING BLADE · SOFTWARE**
