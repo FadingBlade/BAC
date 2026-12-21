@@ -1,4 +1,4 @@
-# BladeAccountCard (BAC)
+# BladeAccountCard
 
 <div align="center">
 
