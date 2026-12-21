@@ -126,3 +126,13 @@ BAC v1.2 adds a simple one-time-ticket SSO flow for websites you control. Regist
 [Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
 
 </div>
+
+---
+
+<div align="center">
+
+**FADINGBLADE · SOFTWARE**
+
+[Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
+
+</div>
